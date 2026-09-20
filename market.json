@@ -1,0 +1,46 @@
+[
+  {
+    "id": "paddleocr",
+    "packageName": "org.autojs.plugin.paddleocr",
+    "name": "PaddleOCR 深度学习文字识别",
+    "version": "v5.0.0",
+    "description": "基于百度飞桨 PP-OCRv5 离线模型与腾讯 ncnn 内核，支持 Vulkan GPU 硬件加速与局部 ROI 极速找字。（当前 AutoX 已原生内置，免安装直接使用）",
+    "downloadUrl": "https://github.com/cho-qiu/ohc-plugins/releases",
+    "author": "AutoX 团队 / 百度飞桨",
+    "tags": ["OCR识别", "核心内置", "Vulkan GPU加速"],
+    "isBuiltIn": true
+  },
+  {
+    "id": "mlkit",
+    "packageName": "org.autojs.plugin.mlkit",
+    "name": "Google MLKit 机器视觉套件",
+    "version": "v16.0.1",
+    "description": "基于 Google MLKit 离线视觉模型，支持条码/二维码极速扫描与离线多国语言识别。（当前 AutoX 已原生内置，免安装直接使用）",
+    "downloadUrl": "https://github.com/cho-qiu/ohc-plugins/releases",
+    "author": "Google / 社区",
+    "tags": ["机器视觉", "二维码", "核心内置"],
+    "isBuiltIn": true
+  },
+  {
+    "id": "opencv_extra",
+    "packageName": "org.autojs.plugin.opencv",
+    "name": "OpenCV 4 增强算子与图像特征插件",
+    "version": "v4.5.2",
+    "description": "内置 OpenCV 4 C++ 原生动态库，扩展极速多尺度模板匹配、仿射单应性变换、自适应二值化与复杂轮廓检测。",
+    "downloadUrl": "https://github.com/cho-qiu/ohc-plugins/releases/download/v1.0.0/plugin-opencv-v4.5.2.apk",
+    "author": "cho-qiu / ohc-plugins",
+    "tags": ["图色计算", "原生JNI", "极速匹配"],
+    "isBuiltIn": false
+  },
+  {
+    "id": "nlp",
+    "packageName": "org.autojs.plugin.nlp",
+    "name": "中文分词与语义分析插件 (NLP)",
+    "version": "v1.0.3",
+    "description": "轻量级本地中文自然语言处理扩展，支持 Jieba 分词、词性标注、关键词抽取与简繁体智能互转。",
+    "downloadUrl": "https://github.com/cho-qiu/ohc-plugins/releases/download/v1.0.0/plugin-nlp-v1.0.3.apk",
+    "author": "社区团队",
+    "tags": ["分词", "文本处理", "离线NLP"],
+    "isBuiltIn": false
+  }
+]
