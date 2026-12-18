@@ -15,11 +15,33 @@
     "packageName": "org.autojs.plugin.mlkit",
     "name": "Google MLKit 机器视觉套件",
     "version": "v16.0.1",
-    "description": "基于 Google MLKit 离线视觉模型，支持条码/二维码极速扫描与离线多国语言识别。（当前 AutoX 已原生内置，免安装直接使用）",
+    "description": "基于 Google MLKit 离线视觉模型，主包原生内置中文/拉丁识别与条码/二维码极速扫描；日/韩/梵文已拆分为可选插件 mlkit_extra 按需下载。",
     "downloadUrl": "https://github.com/cho-qiu/ohc-plugins/releases",
     "author": "Google / 社区",
-    "tags": ["机器视觉", "二维码", "核心内置"],
+    "tags": ["机器视觉", "中英扫码", "核心内置"],
     "isBuiltIn": true
+  },
+  {
+    "id": "tesseract",
+    "packageName": "org.autojs.plugin.tesseract",
+    "name": "Tesseract OCR 离线识别扩展",
+    "version": "v4.8.0",
+    "description": "从主包拆分的独立 Tesseract 4.8.0 OCR 引擎插件（含 arm64 原生库）。安装启用后自动注入全局 tesseract 变量，配合 traineddata 模型库进行多语种识别。",
+    "downloadUrl": "https://github.com/cho-qiu/ohc-plugins/releases/download/v1.1.0/plugin-tesseract-v4.8.0-arm64-v8a.apk",
+    "author": "cho-qiu / ohc-plugins",
+    "tags": ["OCR扩展", "Tesseract", "按需安装"],
+    "isBuiltIn": false
+  },
+  {
+    "id": "mlkit_extra",
+    "packageName": "org.autojs.plugin.mlkit.extra",
+    "name": "Google MLKit 日韩梵文扩展插件",
+    "version": "v16.0.1",
+    "description": "从主包拆分的 Google MLKit 日文(ja)、韩文(ko)、梵文(sa/hi) 离线文字识别扩展插件。安装启用后自动注入全局 mlkit_extra 变量。",
+    "downloadUrl": "https://github.com/cho-qiu/ohc-plugins/releases/download/v1.1.0/plugin-mlkit-extra-v16.0.1-arm64-v8a.apk",
+    "author": "cho-qiu / ohc-plugins",
+    "tags": ["OCR扩展", "日韩梵文", "按需安装"],
+    "isBuiltIn": false
   },
   {
     "id": "opencv_extra",
